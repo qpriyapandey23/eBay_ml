@@ -1,5 +1,5 @@
 # NER for German Automotive Listing Titles
-### eBay 2026 University ML Competition — Team NeuroNinjas1
+### eBay 2026 University ML Competition
 
 Fine-tuned XLM-RoBERTa-base for Named Entity Recognition on German eBay automotive product titles.
 **F-beta Score: 0.89** (β=0.2, precision-optimized) on 25,000 test titles.
